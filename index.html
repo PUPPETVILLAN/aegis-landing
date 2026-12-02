@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0c0f" media="(prefers-color-scheme: dark)">
+  <title>Aegis — Security awareness that holds up</title>
+  <meta name="description" content="Aegis is a consent-first phishing simulation platform for security teams. Scoped campaigns, in-the-moment coaching, and audit-ready evidence — with no real credentials captured.">
+  <script>(function(){try{var t=localStorage.getItem('aegis-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav-wrap" id="navWrap">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Aegis home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M16 3.5 27 8v8.1c0 6.5-4.3 11.2-11 12.4C9.3 27.3 5 22.6 5 16.1V8l11-4.5Z" stroke="currentColor" stroke-width="2.1"/>
+            <path d="m11.3 16.1 2.9 2.9 6.5-6.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>Aegis</span>
+      </a>
+
+      <div class="nav-links" aria-label="Sections">
+        <a href="#product">Platform</a>
+        <a href="#how">How it works</a>
+        <a href="#trust">Trust</a>
+        <a href="#craft">Craft</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M4.3 4.3l1.4 1.4M18.3 18.3l1.4 1.4M2.5 12h2M19.5 12h2M4.3 19.7l1.4-1.4M18.3 5.7l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.4 14.2A8.5 8.5 0 0 1 9.8 3.6 8.5 8.5 0 1 0 20.4 14.2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="btn btn-small btn-ink nav-cta" href="#demo">Book a walkthrough</a>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#product">Platform</a>
+      <a href="#how">How it works</a>
+      <a href="#trust">Trust</a>
+      <a href="#craft">Craft</a>
+      <a class="btn btn-ink" href="#demo">Book a walkthrough</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-wash" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" style="--d:0ms"><span class="live-dot" aria-hidden="true"></span> Security awareness, without the theatre</p>
+          <h1 class="reveal" style="--d:70ms">Train the human firewall.<br><span class="ink-grad">Prove it held.</span></h1>
+          <p class="lede reveal" style="--d:140ms">Aegis runs consent-first phishing simulations that teach people what to notice, give them a one-tap way to report, and hand your team the evidence — without ever capturing a real credential.</p>
+          <div class="cta-row reveal" style="--d:210ms">
+            <a class="btn btn-ink" href="#demo">See a simulation land <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#product">Explore the platform</a>
+          </div>
+          <ul class="micro-list reveal" style="--d:280ms">
+            <li>No credential capture</li>
+            <li>Consent-aware targeting</li>
+            <li>Audit-ready evidence</li>
+          </ul>
+        </div>
+
+        <div class="hero-art reveal" id="heroArt" style="--d:180ms">
+          <div class="art-glow" aria-hidden="true"></div>
+          <div class="glass dashboard" data-parallax>
+            <div class="dash-top">
+              <div>
+                <p class="overline">Campaign · Q1 baseline</p>
+                <h2>Finance &amp; Ops</h2>
+              </div>
+              <span class="status-dot"><i></i> Live</span>
+            </div>
+
+            <div class="dash-main">
+              <div class="ring-wrap">
+                <div class="ring" style="--p:86">
+                  <div class="ring-in">
+                    <strong>86</strong>
+                    <span>readiness</span>
+                  </div>
+                </div>
+              </div>
+              <div class="dash-stats">
+                <div class="dash-stat">
+                  <span>Reported</span>
+                  <strong>68<span>%</span></strong>
+                  <em class="up">+19 pts</em>
+                </div>
+                <div class="dash-stat">
+                  <span>Clicked</span>
+                  <strong>7<span>%</span></strong>
+                  <em class="down">−24 pts</em>
+                </div>
+                <div class="dash-stat">
+                  <span>Time to report</span>
+                  <strong>4<span>m</span></strong>
+                  <em class="up">−2m 10s</em>
+                </div>
+              </div>
+            </div>
+
+            <div class="bars" aria-hidden="true">
+              <span style="--h:38%"></span><span style="--h:52%"></span><span style="--h:44%"></span><span style="--h:66%"></span><span style="--h:58%"></span><span style="--h:78%"></span><span style="--h:72%"></span><span style="--h:91%"></span>
+            </div>
+
+            <div class="dash-foot">
+              <span class="avatar-stack" aria-hidden="true"><i>A</i><i>M</i><i>J</i><i>+42</i></span>
+              <span>42 people coached this week</span>
+            </div>
+          </div>
+
+          <div class="glass float-card">
+            <span class="float-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5 20 7v5.3c0 4.4-3 7.8-8 8.8-5-1-8-4.4-8-8.8V7l8-3.5Z" stroke="currentColor" stroke-width="1.7"/><path d="m8.7 12.1 2.2 2.2 4.6-4.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <strong>Safe by construction</strong>
+              <span>No passwords. No sessions. No proxy.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Principles">
+      <div class="container strip-inner">
+        <span class="strip-label">Built for teams that take consent seriously</span>
+        <ul>
+          <li>GDPR-ready</li>
+          <li>SOC 2 controls</li>
+          <li>WCAG 2.2 AA</li>
+          <li>SSO / SCIM</li>
+          <li>Data residency</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section core" id="product">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">The platform</p>
+          <h2>One simulation core.<br><span class="muted-ink">The whole learning loop.</span></h2>
+          <p class="section-lede">Most tools stop at the click. Aegis closes the loop between the moment someone hesitates, the coaching they get next, and the proof your board asks for.</p>
+        </header>
+
+        <div class="core-shell reveal">
+          <div class="core-tabs" role="tablist" aria-label="Simulation core capabilities">
+            <button class="core-tab is-active" id="tab-scope" role="tab" aria-selected="true" aria-controls="panel-scope" type="button" data-tab="scope">
+              <span class="tab-index">01</span>
+              <span><strong>Scope</strong><small>Target people, not passwords</small></span>
+            </button>
+            <button class="core-tab" id="tab-simulate" role="tab" aria-selected="false" aria-controls="panel-simulate" type="button" data-tab="simulate">
+              <span class="tab-index">02</span>
+              <span><strong>Simulate</strong><small>Realistic, safe scenarios</small></span>
+            </button>
+            <button class="core-tab" id="tab-coach" role="tab" aria-selected="false" aria-controls="panel-coach" type="button" data-tab="coach">
+              <span class="tab-index">03</span>
+              <span><strong>Coach</strong><small>Teach at the moment of doubt</small></span>
+            </button>
+            <button class="core-tab" id="tab-prove" role="tab" aria-selected="false" aria-controls="panel-prove" type="button" data-tab="prove">
+              <span class="tab-index">04</span>
+              <span><strong>Prove</strong><small>Evidence, not anecdotes</small></span>
+            </button>
+          </div>
+
+          <div class="core-stage">
+            <section class="core-panel is-active" id="panel-scope" role="tabpanel" aria-labelledby="tab-scope" tabindex="0">
+              <div class="panel-copy">
+                <p class="panel-kicker">Consent-aware targeting</p>
+                <h3>Choose the group. Set the guardrails. Nothing else happens.</h3>
+                <p>Scope campaigns by department, role, region, or risk tier. Aegis syncs from your identity provider, respects exclusions automatically, and keeps every campaign inside a named, approved boundary.</p>
+                <ul class="checks">
+                  <li>SCIM groups and dynamic audiences</li>
+                  <li>Approval workflows and campaign windows</li>
+                  <li>Automatic exclusions and quiet hours</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="mini-window">
+                  <div class="mini-head"><span>Audience</span><span class="mini-pill">Approved</span></div>
+                  <div class="audience-row"><span class="avatar">F</span><div><strong>Finance</strong><small>24 people · 2 excluded</small></div><span class="checkmark">✓</span></div>
+                  <div class="audience-row"><span class="avatar alt">O</span><div><strong>Operations</strong><small>18 people · 1 excluded</small></div><span class="checkmark">✓</span></div>
+                  <div class="audience-row muted"><span class="avatar ghost">E</span><div><strong>Executive team</strong><small>Excluded by policy</small></div><span class="dashmark">—</span></div>
+                  <div class="mini-foot"><span>Starts in 2 days</span><span>18:00 UTC</span></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="core-panel" id="panel-simulate" role="tabpanel" aria-labelledby="tab-simulate" tabindex="0" hidden>
+              <div class="panel-copy">
+                <p class="panel-kicker">Safe payload library</p>
+                <h3>Scenarios that test judgement — not your incident response.</h3>
+                <p>Pick from a library of credential-free lures, attachment pretexts, and urgent-request scenarios. Every template is reviewed, versioned, and built to stop at the teachable moment.</p>
+                <ul class="checks">
+                  <li>No forms, no credential capture, no session proxying</li>
+                  <li>Difficulty adapts to each learner</li>
+                  <li>Localized copy and sender personas</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="mini-window mail">
+                  <div class="mail-head"><span class="mail-avatar">P</span><div><strong>Payroll update</strong><small>payroll@contoso-benefits.co</small></div><span class="mail-time">09:41</span></div>
+                  <p class="mail-subject">Action needed: confirm your direct deposit</p>
+                  <p class="mail-body">Hi Alex — we’re updating payroll records this week. Please review the new schedule before Friday.</p>
+                  <div class="mail-actions"><span class="mail-btn">Review schedule</span><span class="mail-link">Report phishing</span></div>
+                  <div class="safe-note"><span aria-hidden="true">✓</span> Credential-free simulation · no data is collected when clicked</div>
+                </div>
+              </div>
+            </section>
+
+            <section class="core-panel" id="panel-coach" role="tabpanel" aria-labelledby="tab-coach" tabindex="0" hidden>
+              <div class="panel-copy">
+                <p class="panel-kicker">In-the-moment coaching</p>
+                <h3>When someone clicks, the lesson arrives before the shame.</h3>
+                <p>Aegis shows a short, specific explanation of the signal they missed, gives them a safe way to report, and records completion — without naming and shaming anyone in a dashboard.</p>
+                <ul class="checks">
+                  <li>30-second coaching cards in the flow</li>
+                  <li>One-tap report and “I wasn’t sure” paths</li>
+                  <li>Manager rollups, never individual rankings</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="mini-window coach">
+                  <div class="coach-badge">Nice catch</div>
+                  <p class="coach-title">That sender was pretending to be payroll.</p>
+                  <p class="coach-copy">The domain ended in <code>-benefits.co</code>, not your company domain. Reporting it took 4.2 seconds — faster than 82% of your team.</p>
+                  <div class="coach-progress"><span></span></div>
+                  <div class="coach-foot"><span>Lesson 1 of 3</span><span>Continue</span></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="core-panel" id="panel-prove" role="tabpanel" aria-labelledby="tab-prove" tabindex="0" hidden>
+              <div class="panel-copy">
+                <p class="panel-kicker">Evidence on demand</p>
+                <h3>Show the trend line, the coverage, and the controls.</h3>
+                <p>Export board-ready summaries, campaign evidence, and completion records. Every view is scoped, timestamped, and tied to the policy that authorized the campaign.</p>
+                <ul class="checks">
+                  <li>Board summaries and trend reporting</li>
+                  <li>Policy and approval trail per campaign</li>
+                  <li>Retention windows you control</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="mini-window report">
+                  <div class="mini-head"><span>Quarterly readiness</span><span class="mini-pill">Q1</span></div>
+                  <div class="report-number">86<span>/100</span><em>+12 vs Q4</em></div>
+                  <div class="report-bars" aria-hidden="true"><span style="--h:32%"></span><span style="--h:41%"></span><span style="--h:39%"></span><span style="--h:55%"></span><span style="--h:63%"></span><span style="--h:59%"></span><span style="--h:74%"></span><span style="--h:86%"></span></div>
+                  <div class="report-legend"><span><i class="dot dot-ink"></i>Readiness</span><span><i class="dot dot-soft"></i>Coverage</span></div>
+                  <div class="mini-foot"><span>Export CSV · PDF</span><span>Audit trail attached</span></div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="features">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Everything around the click</p>
+          <h2>Small surface.<br><span class="muted-ink">Serious plumbing.</span></h2>
+        </header>
+        <div class="feature-grid">
+          <article class="feature-card reveal" style="--d:0ms">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5 20 7v5.3c0 4.4-3 7.8-8 8.8-5-1-8-4.4-8-8.8V7l8-3.5Z" stroke="currentColor" stroke-width="1.6"/><path d="m8.7 12.1 2.2 2.2 4.6-4.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>No credential capture. Ever.</h3>
+            <p>There is no password field, no proxy, and no session collection in the product. The simulation stops at the decision point and turns it into a lesson.</p>
+          </article>
+          <article class="feature-card reveal" style="--d:60ms">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7.5h16M4 12h11M4 16.5h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="18.5" cy="16.5" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M18.5 15.2v1.5l1 .6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+            <h3>Reporting that feels instant</h3>
+            <p>A one-tap report path lives in the simulation and in your mail client. Reports route to the right queue with the context your analysts need.</p>
+          </article>
+          <article class="feature-card reveal" style="--d:120ms">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 17.5 9 12l3.2 3.2L20 7.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7.5h5v5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Difficulty that adapts</h3>
+            <p>People who report quickly get subtler scenarios. People who struggle get clearer signals and shorter lessons. No one is stuck at the same test forever.</p>
+          </article>
+          <article class="feature-card reveal" style="--d:180ms">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 4.5h9l3 3v12H6v-15Z" stroke="currentColor" stroke-width="1.6"/><path d="M9 9h6M9 12.5h6M9 16h3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M15 4.5v3h3" stroke="currentColor" stroke-width="1.6"/></svg></span>
+            <h3>Evidence without busywork</h3>
+            <p>Approvals, audiences, delivery, coaching completion, and retention are recorded automatically. Export the story your auditor actually needs.</p>
+          </article>
+          <article class="feature-card reveal" style="--d:240ms">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="9" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M3.8 19c.5-3 2.6-4.6 5.2-4.6s4.7 1.6 5.2 4.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="17" cy="8" r="2.2" stroke="currentColor" stroke-width="1.5"/><path d="M15.2 14.6c2.7-.3 4.7 1.2 5 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+            <h3>Built for the whole team</h3>
+            <p>SSO, SCIM, granular roles, and regional data residency. Security owns the controls; IT owns the rollout; people get a calmer inbox.</p>
+          </article>
+          <article class="feature-card reveal" style="--d:300ms">
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.5"/></svg></span>
+            <h3>Open by default</h3>
+            <p>Transparent methodology, clear scoring, and a public trust page. No dark patterns, no hidden difficulty, no surprise “gotcha” campaigns.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section spatial" id="craft">
+      <div class="container spatial-grid">
+        <div class="spatial-copy">
+          <p class="eyebrow reveal">Craft notes</p>
+          <h2 class="reveal">Depth with<br><span class="muted-ink">a reason.</span></h2>
+          <p class="section-lede reveal">Every 3D move maps to a real relationship: one layer behind another, a card that follows your hand, a transition that shows where the content went. Nothing here spins for decoration.</p>
+          <div class="tech-list">
+            <div class="tech reveal" style="--d:0ms">
+              <span class="tech-num">01</span>
+              <div><strong>Perspective, not spectacle</strong><p>CSS <code>perspective</code> and layered <code>translateZ</code> give the cards hierarchy without a WebGL dependency.</p></div>
+            </div>
+            <div class="tech reveal" style="--d:50ms">
+              <span class="tech-num">02</span>
+              <div><strong>The pointer as a spring</strong><p>A small <code>requestAnimationFrame</code> loop lerps toward the pointer, then carries release velocity into the glide.</p></div>
+            </div>
+            <div class="tech reveal" style="--d:100ms">
+              <span class="tech-num">03</span>
+              <div><strong>Scroll as a timeline</strong><p><code>IntersectionObserver</code> reveals content at the moment it enters view. No scroll-jacking, no layout shift.</p></div>
+            </div>
+            <div class="tech reveal" style="--d:150ms">
+              <span class="tech-num">04</span>
+              <div><strong>Restraint by default</strong><p>Reduced-motion, contrast, and keyboard preferences are treated as first-class inputs — not fallbacks bolted on at the end.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-scene reveal" id="stackScene">
+          <div class="stack-glow" aria-hidden="true"></div>
+          <div class="stack" id="stack" role="img" aria-label="Three layered cards showing a simulation, a coaching moment, and an evidence report">
+            <article class="stack-card card-evidence">
+              <span class="stack-tag">03 · Prove</span>
+              <strong>Audit-ready evidence</strong>
+              <p>Approvals, delivery, coaching completion, and retention — attached to the campaign that produced them.</p>
+              <div class="stack-chart" aria-hidden="true"><i style="--h:34%"></i><i style="--h:48%"></i><i style="--h:42%"></i><i style="--h:61%"></i><i style="--h:74%"></i><i style="--h:88%"></i></div>
+            </article>
+            <article class="stack-card card-coach">
+              <span class="stack-tag">02 · Coach</span>
+              <strong>Teach at the moment of doubt</strong>
+              <p>“That sender was pretending to be payroll. Reporting it took 4.2 seconds.”</p>
+              <div class="stack-meter"><span></span></div>
+            </article>
+            <article class="stack-card card-sim">
+              <span class="stack-tag">01 · Simulate</span>
+              <strong>Credential-free by design</strong>
+              <p>Scenarios stop at the decision point. No password field. No proxy. No session capture.</p>
+              <div class="stack-signals" aria-hidden="true"><span>Mismatched domain</span><span>Urgency</span><span>Unexpected request</span></div>
+              <ul class="stack-checks" aria-hidden="true"><li>No password field</li><li>No proxy or session replay</li><li>Stops at the coaching moment</li></ul>
+              <div class="stack-chips"><span>Safe payload</span><span>Localized</span><span>Adaptive</span></div>
+            </article>
+          </div>
+          <p class="drag-hint"><span aria-hidden="true">↔</span> Drag to rotate</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section metrics">
+      <div class="container">
+        <div class="metrics-head reveal">
+          <p class="eyebrow">What good looks like</p>
+          <h2>Fewer clicks.<br><span class="muted-ink">Faster reports. Better habits.</span></h2>
+          <p class="section-lede">Targets from a mature, consent-first program — not a leaderboard.</p>
+        </div>
+        <div class="metric-grid">
+          <div class="metric-card reveal" style="--d:0ms"><strong>41<span>%</span></strong><p>faster reporting after three cycles</p></div>
+          <div class="metric-card reveal" style="--d:70ms"><strong>3.2<span>×</span></strong><p>coaching completion versus annual training</p></div>
+          <div class="metric-card reveal" style="--d:140ms"><strong>0</strong><p>real credentials stored, ever</p></div>
+          <div class="metric-card reveal" style="--d:210ms"><strong>14<span>d</span></strong><p>from scoping to the first evidence pack</p></div>
+        </div>
+        <p class="fineprint reveal">Illustrative program targets. Your baseline will differ.</p>
+      </div>
+    </section>
+
+    <section class="section how" id="how">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>Four steps.<br><span class="muted-ink">No theatre.</span></h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal" style="--d:0ms">
+            <span class="step-num">01</span>
+            <h3>Scope</h3>
+            <p>Connect your identity provider, pick an approved audience, and set the campaign window and exclusions.</p>
+          </li>
+          <li class="step reveal" style="--d:80ms">
+            <span class="step-num">02</span>
+            <h3>Simulate</h3>
+            <p>Choose a credential-free scenario. Aegis handles delivery, localization, and the safe landing experience.</p>
+          </li>
+          <li class="step reveal" style="--d:160ms">
+            <span class="step-num">03</span>
+            <h3>Coach</h3>
+            <p>Every interaction ends in a short, specific lesson and a one-tap report path. No public shaming.</p>
+          </li>
+          <li class="step reveal" style="--d:240ms">
+            <span class="step-num">04</span>
+            <h3>Prove</h3>
+            <p>Track readiness, reporting speed, and completion. Export the evidence with the approval trail attached.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section trust" id="trust">
+      <div class="container trust-grid">
+        <div class="trust-copy reveal">
+          <p class="eyebrow">Trust, in writing</p>
+          <h2>Consent is a product feature.<br><span class="muted-ink">Not a disclaimer.</span></h2>
+          <p class="section-lede">Aegis is designed for organizations that want to measure judgement without collecting secrets. The guardrails are architectural, not a setting someone can forget to turn on.</p>
+          <a class="text-link" href="#demo">Read the trust principles <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="trust-list">
+          <div class="trust-item reveal" style="--d:0ms">
+            <span class="trust-check" aria-hidden="true">✓</span>
+            <div><strong>No password fields</strong><p>Simulations never ask for, transmit, or store a credential. There is no proxy and no session replay.</p></div>
+          </div>
+          <div class="trust-item reveal" style="--d:60ms">
+            <span class="trust-check" aria-hidden="true">✓</span>
+            <div><strong>Data minimization</strong><p>Only the signals needed for coaching and evidence are retained. Retention windows are explicit and configurable.</p></div>
+          </div>
+          <div class="trust-item reveal" style="--d:120ms">
+            <span class="trust-check" aria-hidden="true">✓</span>
+            <div><strong>Tenant isolation</strong><p>Separate keys, scoped access, and audit logs for every administrative action. Regional residency available.</p></div>
+          </div>
+          <div class="trust-item reveal" style="--d:180ms">
+            <span class="trust-check" aria-hidden="true">✓</span>
+            <div><strong>Accessible learning</strong><p>WCAG 2.2 AA targets, keyboard-first controls, reduced-motion support, and plain-language coaching.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section demo" id="demo">
+      <div class="container demo-shell reveal">
+        <div class="demo-copy">
+          <p class="eyebrow">Try the safe moment</p>
+          <h2>What a report feels like.</h2>
+          <p>No form, no password, no redirect. This is the whole interaction a learner sees — short, specific, and kind.</p>
+          <div class="demo-note"><span aria-hidden="true">i</span> This is a local demo. Nothing is sent anywhere.</div>
+        </div>
+        <div class="demo-stage" id="demoStage">
+          <div class="demo-mail" id="demoMail">
+            <div class="demo-mail-head">
+              <span class="demo-avatar">P</span>
+              <div><strong>Payroll update</strong><small>payroll@contoso-benefits.co</small></div>
+              <span class="demo-time">09:41</span>
+            </div>
+            <p class="demo-subject">Action needed: confirm your direct deposit</p>
+            <p class="demo-body">Hi Alex — we’re updating payroll records this week. Please review the new schedule before Friday.</p>
+            <div class="demo-actions">
+              <button class="btn btn-ink btn-demo" id="reportBtn" type="button">Report phishing</button>
+              <button class="btn btn-ghost btn-demo" id="safeBtn" type="button">I wasn’t sure</button>
+            </div>
+          </div>
+          <div class="demo-success" id="demoSuccess" hidden>
+            <div class="success-mark" aria-hidden="true">✓</div>
+            <p class="panel-kicker">Reported in 4.2s</p>
+            <h3>Nice catch.</h3>
+            <p>The sender used <code>-benefits.co</code>, not your company domain. That report just helped the next person too.</p>
+            <button class="btn btn-ghost" id="replayBtn" type="button">Replay the demo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta">
+      <div class="container final-shell reveal">
+        <div class="cta-orb" aria-hidden="true"></div>
+        <p class="eyebrow">Start with a baseline, not a blame game</p>
+        <h2>See what your team<br><span class="ink-grad">already notices.</span></h2>
+        <p>Run a small, consent-first campaign. Get a readiness baseline, a coaching loop, and an evidence pack your leadership can actually use.</p>
+        <div class="cta-row center">
+          <a class="btn btn-ink" href="mailto:hello@aegis.example">Book a walkthrough <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="#product">Explore the platform</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 3.5 27 8v8.1c0 6.5-4.3 11.2-11 12.4C9.3 27.3 5 22.6 5 16.1V8l11-4.5Z" stroke="currentColor" stroke-width="2.1"/><path d="m11.3 16.1 2.9 2.9 6.5-6.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Aegis</span></a>
+        <p>Security awareness that holds up in the real world.</p>
+        <p class="footer-fine">A safe placeholder concept. No real campaigns, credentials, or customer data.</p>
+      </div>
+      <div class="footer-col">
+        <strong>Product</strong>
+        <a href="#product">Simulation Core</a>
+        <a href="#features">Features</a>
+        <a href="#trust">Trust</a>
+      </div>
+      <div class="footer-col">
+        <strong>Company</strong>
+        <a href="#how">How it works</a>
+        <a href="#demo">Demo</a>
+        <a href="mailto:hello@aegis.example">Contact</a>
+      </div>
+      <div class="footer-col">
+        <strong>Legal</strong>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Responsible use</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Aegis Security Labs</span>
+      <span class="footer-status"><i aria-hidden="true"></i> All systems calm</span>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
