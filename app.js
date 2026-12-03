@@ -141,6 +141,151 @@
     });
   });
 
+  /* ---------- cinematic loop ---------- */
+  var cinema = document.getElementById('product');
+  var cinemaStage = document.getElementById('cinemaStage');
+  var sceneDeck = document.getElementById('sceneDeck');
+  var sceneCards = Array.prototype.slice.call(document.querySelectorAll('.scene-card'));
+  var sceneTabs = Array.prototype.slice.call(document.querySelectorAll('.scene-tab'));
+  var sceneCount = document.getElementById('sceneCount');
+  var sceneTitle = document.getElementById('sceneTitle');
+  var sceneDesc = document.getElementById('sceneDesc');
+  var sceneTrack = document.getElementById('sceneTrack');
+  var sceneInfo = [
+    { title: 'Scope', desc: 'Choose the group, set the guardrails, and keep every campaign inside a named, approved boundary.' },
+    { title: 'Simulate', desc: 'Run credential-free scenarios that stop at the decision point. No password field, no proxy, no session capture.' },
+    { title: 'Coach', desc: 'Meet the moment with a short, specific lesson and a one-tap report path. No public rankings.' },
+    { title: 'Prove', desc: 'Export board-ready evidence, scoped to the campaign and tied to the policy that authorized it.' }
+  ];
+  var sceneIndex = 0;
+  var compactQuery = window.matchMedia('(max-width: 1080px)');
+  var cinemaCompact = compactQuery.matches || reduce;
+
+  function clampScene(n, lo, hi) { return Math.max(lo, Math.min(hi, n)); }
+
+  function paintDeck(position) {
+    var active = Math.round(position);
+    sceneCards.forEach(function (card, idx) {
+      var offset = idx - position;
+      var abs = Math.abs(offset);
+      var isActive = idx === active;
+      var x = offset * 38;
+      var y = offset * 16;
+      var z = -abs * 180;
+      var ry = -offset * (isActive ? 7 : 22);
+      var rz = offset * (isActive ? .5 : 1.4);
+      var scale = isActive ? 1 - abs * .018 : Math.max(.7, 1 - abs * .045);
+      card.style.transform = 'translate3d(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px,' + z.toFixed(2) + 'px) rotateY(' + ry.toFixed(2) + 'deg) rotateZ(' + rz.toFixed(2) + 'deg) scale(' + scale.toFixed(3) + ')';
+      card.style.opacity = isActive ? '1' : String(Math.max(0, .22 - abs * .08));
+      card.style.filter = isActive ? 'none' : 'blur(' + Math.min(7, abs * 7).toFixed(1) + 'px) brightness(.55)';
+      card.style.zIndex = String(20 - Math.round(abs * 2));
+      card.style.pointerEvents = isActive ? 'auto' : 'none';
+    });
+  }
+
+  function scrollToScene(i) {
+    if (!cinema || !sceneCards.length) return;
+    var total = cinema.offsetHeight - window.innerHeight;
+    var target = cinema.offsetTop + (i / (sceneCards.length - 1)) * total;
+    window.scrollTo({ top: target, behavior: reduce ? 'auto' : 'smooth' });
+  }
+
+  function setScene(i, shouldScroll) {
+    if (!sceneCards.length) return;
+    i = clampScene(i, 0, sceneCards.length - 1);
+    sceneIndex = i;
+    if (sceneCount) sceneCount.textContent = String(i + 1).padStart(2, '0') + ' / ' + String(sceneCards.length).padStart(2, '0');
+    if (sceneTitle) sceneTitle.textContent = sceneInfo[i].title;
+    if (sceneDesc) sceneDesc.textContent = sceneInfo[i].desc;
+    if (!reduce) {
+      [sceneTitle, sceneDesc, sceneCount].forEach(function (el) {
+        if (!el || !el.animate) return;
+        el.animate([
+          { opacity: 0, transform: 'translateY(6px)' },
+          { opacity: 1, transform: 'none' }
+        ], { duration: 360, easing: 'cubic-bezier(.22,1,.36,1)' });
+      });
+    }
+    sceneTabs.forEach(function (tab, idx) {
+      var on = idx === i;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (cinemaCompact) {
+      paintDeck(i);
+      if (sceneTrack) sceneTrack.style.width = (i / (sceneCards.length - 1) * 100) + '%';
+    }
+    if (shouldScroll) scrollToScene(i);
+  }
+
+  function updateCinema() {
+    if (!cinema || !sceneCards.length || cinemaCompact) return;
+    var rect = cinema.getBoundingClientRect();
+    var total = cinema.offsetHeight - window.innerHeight;
+    var p = clampScene(-rect.top / total, 0, 1);
+    var position = p * (sceneCards.length - 1);
+    var idx = Math.round(position);
+    if (idx !== sceneIndex) setScene(idx, false);
+    paintDeck(position);
+    if (sceneTrack) sceneTrack.style.width = (p * 100).toFixed(2) + '%';
+    cinema.classList.toggle('is-done', p > 0.94);
+    cinema.style.setProperty('--cinema-p', p.toFixed(3));
+  }
+
+  sceneTabs.forEach(function (tab, idx) {
+    tab.addEventListener('click', function () { setScene(idx, !cinemaCompact); });
+  });
+
+  function syncCinemaMode() {
+    cinemaCompact = compactQuery.matches || reduce;
+    if (cinemaCompact) setScene(sceneIndex, false);
+    else updateCinema();
+  }
+
+  if (compactQuery.addEventListener) compactQuery.addEventListener('change', syncCinemaMode);
+  else if (compactQuery.addListener) compactQuery.addListener(syncCinemaMode);
+
+  var cinemaRaf = null;
+  function queueCinema() {
+    if (cinemaRaf) return;
+    cinemaRaf = requestAnimationFrame(function () { cinemaRaf = null; updateCinema(); });
+  }
+  window.addEventListener('scroll', queueCinema, { passive: true });
+  window.addEventListener('resize', queueCinema);
+  setScene(0, false);
+  syncCinemaMode();
+
+  /* pointer tilt on the scene deck */
+  if (cinemaStage && sceneDeck && finePointer && !reduce) {
+    var deckX = 0, deckY = 0, deckTX = 0, deckTY = 0, deckRaf = null;
+    function deckFrame() {
+      deckX += (deckTX - deckX) * 0.12;
+      deckY += (deckTY - deckY) * 0.12;
+      sceneDeck.style.setProperty('--deck-x', deckY.toFixed(2) + 'deg');
+      sceneDeck.style.setProperty('--deck-y', deckX.toFixed(2) + 'deg');
+      if (Math.abs(deckTX - deckX) > 0.04 || Math.abs(deckTY - deckY) > 0.04) {
+        deckRaf = requestAnimationFrame(deckFrame);
+      } else {
+        deckRaf = null;
+      }
+    }
+    function kickDeck() { if (!deckRaf) deckRaf = requestAnimationFrame(deckFrame); }
+    cinemaStage.addEventListener('pointermove', function (ev) {
+      var r = cinemaStage.getBoundingClientRect();
+      var nx = (ev.clientX - r.left) / r.width - 0.5;
+      var ny = (ev.clientY - r.top) / r.height - 0.5;
+      deckTX = nx * 7;
+      deckTY = ny * -5;
+      cinemaStage.classList.add('is-tilting');
+      kickDeck();
+    });
+    cinemaStage.addEventListener('pointerleave', function () {
+      deckTX = 0; deckTY = 0;
+      cinemaStage.classList.remove('is-tilting');
+      kickDeck();
+    });
+  }
+
   /* ---------- demo ---------- */
   var reportBtn = document.getElementById('reportBtn');
   var safeBtn = document.getElementById('safeBtn');

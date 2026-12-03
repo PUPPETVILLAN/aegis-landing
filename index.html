@@ -150,124 +150,100 @@
       </div>
     </section>
 
-    <section class="section core" id="product">
-      <div class="container">
-        <header class="section-head reveal">
-          <p class="eyebrow">The platform</p>
-          <h2>One simulation core.<br><span class="muted-ink">The whole learning loop.</span></h2>
-          <p class="section-lede">Most tools stop at the click. Aegis closes the loop between the moment someone hesitates, the coaching they get next, and the proof your board asks for.</p>
-        </header>
+    <section class="cinema" id="product" aria-labelledby="cinemaTitle">
+      <div class="cinema-sticky">
+        <div class="cinema-bg" aria-hidden="true">
+          <span class="cinema-orb orb-a"></span>
+          <span class="cinema-orb orb-b"></span>
+          <span class="cinema-word">AEGIS</span>
+          <span class="cinema-gridlines"></span>
+        </div>
 
-        <div class="core-shell reveal">
-          <div class="core-tabs" role="tablist" aria-label="Simulation core capabilities">
-            <button class="core-tab is-active" id="tab-scope" role="tab" aria-selected="true" aria-controls="panel-scope" type="button" data-tab="scope">
-              <span class="tab-index">01</span>
-              <span><strong>Scope</strong><small>Target people, not passwords</small></span>
-            </button>
-            <button class="core-tab" id="tab-simulate" role="tab" aria-selected="false" aria-controls="panel-simulate" type="button" data-tab="simulate">
-              <span class="tab-index">02</span>
-              <span><strong>Simulate</strong><small>Realistic, safe scenarios</small></span>
-            </button>
-            <button class="core-tab" id="tab-coach" role="tab" aria-selected="false" aria-controls="panel-coach" type="button" data-tab="coach">
-              <span class="tab-index">03</span>
-              <span><strong>Coach</strong><small>Teach at the moment of doubt</small></span>
-            </button>
-            <button class="core-tab" id="tab-prove" role="tab" aria-selected="false" aria-controls="panel-prove" type="button" data-tab="prove">
-              <span class="tab-index">04</span>
-              <span><strong>Prove</strong><small>Evidence, not anecdotes</small></span>
-            </button>
+        <div class="container cinema-grid">
+          <div class="cinema-copy">
+            <p class="eyebrow">The platform</p>
+            <h2 id="cinemaTitle">One core.<br><span>Four scenes.</span></h2>
+
+            <div class="scene-readout" aria-live="polite">
+              <span class="scene-count" id="sceneCount">01 / 04</span>
+              <h3 id="sceneTitle">Scope</h3>
+              <p id="sceneDesc">Choose the group, set the guardrails, and keep every campaign inside a named, approved boundary.</p>
+            </div>
+
+            <div class="scene-nav" aria-label="Aegis loop scenes">
+              <button class="scene-tab is-active" type="button" aria-pressed="true" data-scene="0"><span>01</span> Scope</button>
+              <button class="scene-tab" type="button" aria-pressed="false" data-scene="1"><span>02</span> Simulate</button>
+              <button class="scene-tab" type="button" aria-pressed="false" data-scene="2"><span>03</span> Coach</button>
+              <button class="scene-tab" type="button" aria-pressed="false" data-scene="3"><span>04</span> Prove</button>
+            </div>
+            <div class="scene-track" aria-hidden="true"><span id="sceneTrack"></span></div>
           </div>
 
-          <div class="core-stage">
-            <section class="core-panel is-active" id="panel-scope" role="tabpanel" aria-labelledby="tab-scope" tabindex="0">
-              <div class="panel-copy">
-                <p class="panel-kicker">Consent-aware targeting</p>
-                <h3>Choose the group. Set the guardrails. Nothing else happens.</h3>
-                <p>Scope campaigns by department, role, region, or risk tier. Aegis syncs from your identity provider, respects exclusions automatically, and keeps every campaign inside a named, approved boundary.</p>
-                <ul class="checks">
-                  <li>SCIM groups and dynamic audiences</li>
-                  <li>Approval workflows and campaign windows</li>
-                  <li>Automatic exclusions and quiet hours</li>
-                </ul>
-              </div>
-              <div class="panel-visual">
-                <div class="mini-window">
-                  <div class="mini-head"><span>Audience</span><span class="mini-pill">Approved</span></div>
-                  <div class="audience-row"><span class="avatar">F</span><div><strong>Finance</strong><small>24 people · 2 excluded</small></div><span class="checkmark">✓</span></div>
-                  <div class="audience-row"><span class="avatar alt">O</span><div><strong>Operations</strong><small>18 people · 1 excluded</small></div><span class="checkmark">✓</span></div>
-                  <div class="audience-row muted"><span class="avatar ghost">E</span><div><strong>Executive team</strong><small>Excluded by policy</small></div><span class="dashmark">—</span></div>
-                  <div class="mini-foot"><span>Starts in 2 days</span><span>18:00 UTC</span></div>
-                </div>
-              </div>
-            </section>
+          <div class="cinema-stage" id="cinemaStage" aria-hidden="true">
+            <div class="core-orbit">
+              <span class="orbit orbit-a"></span>
+              <span class="orbit orbit-b"></span>
+              <span class="orbit orbit-c"></span>
+              <span class="orbit-node node-a"></span>
+              <span class="orbit-node node-b"></span>
+              <span class="orbit-node node-c"></span>
+            </div>
 
-            <section class="core-panel" id="panel-simulate" role="tabpanel" aria-labelledby="tab-simulate" tabindex="0" hidden>
-              <div class="panel-copy">
-                <p class="panel-kicker">Safe payload library</p>
-                <h3>Scenarios that test judgement — not your incident response.</h3>
-                <p>Pick from a library of credential-free lures, attachment pretexts, and urgent-request scenarios. Every template is reviewed, versioned, and built to stop at the teachable moment.</p>
-                <ul class="checks">
-                  <li>No forms, no credential capture, no session proxying</li>
-                  <li>Difficulty adapts to each learner</li>
-                  <li>Localized copy and sender personas</li>
-                </ul>
-              </div>
-              <div class="panel-visual">
-                <div class="mini-window mail">
-                  <div class="mail-head"><span class="mail-avatar">P</span><div><strong>Payroll update</strong><small>payroll@contoso-benefits.co</small></div><span class="mail-time">09:41</span></div>
-                  <p class="mail-subject">Action needed: confirm your direct deposit</p>
-                  <p class="mail-body">Hi Alex — we’re updating payroll records this week. Please review the new schedule before Friday.</p>
-                  <div class="mail-actions"><span class="mail-btn">Review schedule</span><span class="mail-link">Report phishing</span></div>
-                  <div class="safe-note"><span aria-hidden="true">✓</span> Credential-free simulation · no data is collected when clicked</div>
+            <div class="scene-deck" id="sceneDeck">
+              <article class="scene-card" data-scene="0">
+                <span class="scene-tag">01 · Scope</span>
+                <h3>Target people,<br>not passwords.</h3>
+                <p>Identity-provider groups, approval windows, and exclusions that hold automatically.</p>
+                <div class="scene-ui">
+                  <div class="scene-ui-head"><span>Audience</span><span class="scene-pill">Approved</span></div>
+                  <div class="scene-person"><i>F</i><div><strong>Finance</strong><small>24 people · 2 excluded</small></div><b>✓</b></div>
+                  <div class="scene-person"><i class="alt">O</i><div><strong>Operations</strong><small>18 people · 1 excluded</small></div><b>✓</b></div>
+                  <div class="scene-person muted"><i class="ghost">E</i><div><strong>Executive team</strong><small>Excluded by policy</small></div><b>—</b></div>
                 </div>
-              </div>
-            </section>
+              </article>
 
-            <section class="core-panel" id="panel-coach" role="tabpanel" aria-labelledby="tab-coach" tabindex="0" hidden>
-              <div class="panel-copy">
-                <p class="panel-kicker">In-the-moment coaching</p>
-                <h3>When someone clicks, the lesson arrives before the shame.</h3>
-                <p>Aegis shows a short, specific explanation of the signal they missed, gives them a safe way to report, and records completion — without naming and shaming anyone in a dashboard.</p>
-                <ul class="checks">
-                  <li>30-second coaching cards in the flow</li>
-                  <li>One-tap report and “I wasn’t sure” paths</li>
-                  <li>Manager rollups, never individual rankings</li>
-                </ul>
-              </div>
-              <div class="panel-visual">
-                <div class="mini-window coach">
-                  <div class="coach-badge">Nice catch</div>
-                  <p class="coach-title">That sender was pretending to be payroll.</p>
-                  <p class="coach-copy">The domain ended in <code>-benefits.co</code>, not your company domain. Reporting it took 4.2 seconds — faster than 82% of your team.</p>
-                  <div class="coach-progress"><span></span></div>
-                  <div class="coach-foot"><span>Lesson 1 of 3</span><span>Continue</span></div>
+              <article class="scene-card" data-scene="1">
+                <span class="scene-tag">02 · Simulate</span>
+                <h3>Practice the<br>moment, safely.</h3>
+                <p>Credential-free scenarios that stop at the decision point and never touch a real secret.</p>
+                <div class="scene-ui scene-mail">
+                  <div class="scene-ui-head"><i class="mail-avatar">P</i><div><strong>Payroll update</strong><small>payroll@contoso-benefits.co</small></div><span>09:41</span></div>
+                  <p class="scene-mail-subject">Action needed: confirm your direct deposit</p>
+                  <p class="scene-mail-body">Hi Alex — we’re updating payroll records this week. Please review the new schedule before Friday.</p>
+                  <div class="scene-mail-actions"><span>Review schedule</span><em>Report phishing</em></div>
+                  <p class="scene-safe"><b>✓</b> No password field. No proxy. No session capture.</p>
                 </div>
-              </div>
-            </section>
+              </article>
 
-            <section class="core-panel" id="panel-prove" role="tabpanel" aria-labelledby="tab-prove" tabindex="0" hidden>
-              <div class="panel-copy">
-                <p class="panel-kicker">Evidence on demand</p>
-                <h3>Show the trend line, the coverage, and the controls.</h3>
-                <p>Export board-ready summaries, campaign evidence, and completion records. Every view is scoped, timestamped, and tied to the policy that authorized the campaign.</p>
-                <ul class="checks">
-                  <li>Board summaries and trend reporting</li>
-                  <li>Policy and approval trail per campaign</li>
-                  <li>Retention windows you control</li>
-                </ul>
-              </div>
-              <div class="panel-visual">
-                <div class="mini-window report">
-                  <div class="mini-head"><span>Quarterly readiness</span><span class="mini-pill">Q1</span></div>
-                  <div class="report-number">86<span>/100</span><em>+12 vs Q4</em></div>
-                  <div class="report-bars" aria-hidden="true"><span style="--h:32%"></span><span style="--h:41%"></span><span style="--h:39%"></span><span style="--h:55%"></span><span style="--h:63%"></span><span style="--h:59%"></span><span style="--h:74%"></span><span style="--h:86%"></span></div>
-                  <div class="report-legend"><span><i class="dot dot-ink"></i>Readiness</span><span><i class="dot dot-soft"></i>Coverage</span></div>
-                  <div class="mini-foot"><span>Export CSV · PDF</span><span>Audit trail attached</span></div>
+              <article class="scene-card" data-scene="2">
+                <span class="scene-tag">03 · Coach</span>
+                <h3>Turn a click<br>into a lesson.</h3>
+                <p>A short, specific coaching moment arrives before the shame. The report path is one tap away.</p>
+                <div class="scene-ui scene-coach">
+                  <span class="scene-badge">Nice catch</span>
+                  <h4>That sender was pretending to be payroll.</h4>
+                  <p>The domain ended in <code>-benefits.co</code>, not your company domain. Reporting took 4.2 seconds — faster than 82% of your team.</p>
+                  <div class="scene-meter"><span></span></div>
+                  <div class="scene-foot"><span>Lesson 1 of 3</span><strong>Continue</strong></div>
                 </div>
-              </div>
-            </section>
+              </article>
+
+              <article class="scene-card" data-scene="3">
+                <span class="scene-tag">04 · Prove</span>
+                <h3>Show the trend.<br>Keep the trail.</h3>
+                <p>Board-ready evidence, scoped to the campaign and tied to the policy that authorized it.</p>
+                <div class="scene-ui scene-report">
+                  <div class="scene-ui-head"><span>Quarterly readiness</span><span class="scene-pill">Q1</span></div>
+                  <div class="scene-score">86<span>/100</span><em>+12 vs Q4</em></div>
+                  <div class="scene-bars" aria-hidden="true"><i style="--h:32%"></i><i style="--h:41%"></i><i style="--h:39%"></i><i style="--h:55%"></i><i style="--h:63%"></i><i style="--h:59%"></i><i style="--h:74%"></i><i style="--h:86%"></i></div>
+                  <div class="scene-foot"><span>Export CSV · PDF</span><strong>Audit trail attached</strong></div>
+                </div>
+              </article>
+            </div>
           </div>
         </div>
+
+        <div class="cinema-cue"><span></span> Scroll to move the loop</div>
       </div>
     </section>
 
