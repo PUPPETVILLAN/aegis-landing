@@ -57,83 +57,45 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
-      <div class="hero-wash" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow reveal" style="--d:0ms"><span class="live-dot" aria-hidden="true"></span> Security awareness, without the theatre</p>
-          <h1 class="reveal" style="--d:70ms">Train the human firewall.<br><span class="ink-grad">Prove it held.</span></h1>
-          <p class="lede reveal" style="--d:140ms">Aegis runs consent-first phishing simulations that teach people what to notice, give them a one-tap way to report, and hand your team the evidence — without ever capturing a real credential.</p>
-          <div class="cta-row reveal" style="--d:210ms">
-            <a class="btn btn-ink" href="#demo">See a simulation land <span class="arr" aria-hidden="true">↗</span></a>
-            <a class="btn btn-ghost" href="#product">Explore the platform</a>
-          </div>
-          <ul class="micro-list reveal" style="--d:280ms">
-            <li>No credential capture</li>
-            <li>Consent-aware targeting</li>
-            <li>Audit-ready evidence</li>
-          </ul>
+    <section class="film" id="top" aria-labelledby="filmHeading">
+      <div class="film-sticky">
+        <canvas id="heroCore" class="core-canvas" aria-hidden="true"></canvas>
+        <div class="film-vignette" aria-hidden="true"></div>
+        <div class="film-grain" aria-hidden="true"></div>
+
+        <div class="film-top container" aria-hidden="true">
+          <span>Aegis · Human risk, handled</span>
+          <span>Consent-first · No credential capture</span>
         </div>
 
-        <div class="hero-art reveal" id="heroArt" style="--d:180ms">
-          <div class="art-glow" aria-hidden="true"></div>
-          <div class="glass dashboard" data-parallax>
-            <div class="dash-top">
-              <div>
-                <p class="overline">Campaign · Q1 baseline</p>
-                <h2>Finance &amp; Ops</h2>
-              </div>
-              <span class="status-dot"><i></i> Live</span>
-            </div>
+        <h1 class="sr-only" id="filmHeading">Aegis: trust is a human system. Train the human firewall. Prove it held.</h1>
 
-            <div class="dash-main">
-              <div class="ring-wrap">
-                <div class="ring" style="--p:86">
-                  <div class="ring-in">
-                    <strong>86</strong>
-                    <span>readiness</span>
-                  </div>
-                </div>
-              </div>
-              <div class="dash-stats">
-                <div class="dash-stat">
-                  <span>Reported</span>
-                  <strong>68<span>%</span></strong>
-                  <em class="up">+19 pts</em>
-                </div>
-                <div class="dash-stat">
-                  <span>Clicked</span>
-                  <strong>7<span>%</span></strong>
-                  <em class="down">−24 pts</em>
-                </div>
-                <div class="dash-stat">
-                  <span>Time to report</span>
-                  <strong>4<span>m</span></strong>
-                  <em class="up">−2m 10s</em>
-                </div>
-              </div>
-            </div>
-
-            <div class="bars" aria-hidden="true">
-              <span style="--h:38%"></span><span style="--h:52%"></span><span style="--h:44%"></span><span style="--h:66%"></span><span style="--h:58%"></span><span style="--h:78%"></span><span style="--h:72%"></span><span style="--h:91%"></span>
-            </div>
-
-            <div class="dash-foot">
-              <span class="avatar-stack" aria-hidden="true"><i>A</i><i>M</i><i>J</i><i>+42</i></span>
-              <span>42 people coached this week</span>
-            </div>
+        <div class="film-phases" aria-hidden="true">
+          <div class="film-phase is-active" data-phase="0">
+            <span class="film-line">TRUST</span>
+            <span class="film-line outline">IS A HUMAN</span>
+            <span class="film-line">SYSTEM.</span>
           </div>
-
-          <div class="glass float-card">
-            <span class="float-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5 20 7v5.3c0 4.4-3 7.8-8 8.8-5-1-8-4.4-8-8.8V7l8-3.5Z" stroke="currentColor" stroke-width="1.7"/><path d="m8.7 12.1 2.2 2.2 4.6-4.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <div>
-              <strong>Safe by construction</strong>
-              <span>No passwords. No sessions. No proxy.</span>
-            </div>
+          <div class="film-phase" data-phase="1">
+            <span class="film-line">TRAIN</span>
+            <span class="film-line gradient">THE HUMAN</span>
+            <span class="film-line">FIREWALL.</span>
+          </div>
+          <div class="film-phase" data-phase="2">
+            <span class="film-line">PROVE</span>
+            <span class="film-line gradient">IT HELD.</span>
           </div>
         </div>
+
+        <div class="film-bottom container">
+          <p class="film-sub" id="filmSub">Aegis turns phishing simulations into a consent-first learning loop — without capturing a real credential.</p>
+          <div class="film-links">
+            <a href="#product">Explore the platform <span aria-hidden="true">↓</span></a>
+            <a href="#demo">See the loop <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="film-scroll" aria-hidden="true"><span></span> Scroll to enter</div>
       </div>
     </section>
 
@@ -180,65 +142,82 @@
           </div>
 
           <div class="cinema-stage" id="cinemaStage" aria-hidden="true">
-            <div class="core-orbit">
-              <span class="orbit orbit-a"></span>
-              <span class="orbit orbit-b"></span>
-              <span class="orbit orbit-c"></span>
-              <span class="orbit-node node-a"></span>
-              <span class="orbit-node node-b"></span>
-              <span class="orbit-node node-c"></span>
-            </div>
-
-            <div class="scene-deck" id="sceneDeck">
-              <article class="scene-card" data-scene="0">
-                <span class="scene-tag">01 · Scope</span>
-                <h3>Target people,<br>not passwords.</h3>
-                <p>Identity-provider groups, approval windows, and exclusions that hold automatically.</p>
-                <div class="scene-ui">
-                  <div class="scene-ui-head"><span>Audience</span><span class="scene-pill">Approved</span></div>
-                  <div class="scene-person"><i>F</i><div><strong>Finance</strong><small>24 people · 2 excluded</small></div><b>✓</b></div>
-                  <div class="scene-person"><i class="alt">O</i><div><strong>Operations</strong><small>18 people · 1 excluded</small></div><b>✓</b></div>
-                  <div class="scene-person muted"><i class="ghost">E</i><div><strong>Executive team</strong><small>Excluded by policy</small></div><b>—</b></div>
+            <canvas id="sceneCore" class="scene-canvas"></canvas>
+            <div class="scene-fragments">
+              <div class="scene-frag-group is-active" data-frags="0">
+                <div class="scene-frag frag-tl">
+                  <span class="frag-label">Audience</span>
+                  <strong>Finance</strong>
+                  <em>24 people · 2 excluded</em>
+                  <div class="frag-line"><span>Window</span><b>18:00 UTC</b></div>
                 </div>
-              </article>
-
-              <article class="scene-card" data-scene="1">
-                <span class="scene-tag">02 · Simulate</span>
-                <h3>Practice the<br>moment, safely.</h3>
-                <p>Credential-free scenarios that stop at the decision point and never touch a real secret.</p>
-                <div class="scene-ui scene-mail">
-                  <div class="scene-ui-head"><i class="mail-avatar">P</i><div><strong>Payroll update</strong><small>payroll@contoso-benefits.co</small></div><span>09:41</span></div>
-                  <p class="scene-mail-subject">Action needed: confirm your direct deposit</p>
-                  <p class="scene-mail-body">Hi Alex — we’re updating payroll records this week. Please review the new schedule before Friday.</p>
-                  <div class="scene-mail-actions"><span>Review schedule</span><em>Report phishing</em></div>
-                  <p class="scene-safe"><b>✓</b> No password field. No proxy. No session capture.</p>
+                <div class="scene-frag frag-tr">
+                  <span class="frag-label">Guardrail</span>
+                  <strong><span class="frag-dot"></span>Approved</strong>
+                  <em>Named campaign boundary</em>
                 </div>
-              </article>
-
-              <article class="scene-card" data-scene="2">
-                <span class="scene-tag">03 · Coach</span>
-                <h3>Turn a click<br>into a lesson.</h3>
-                <p>A short, specific coaching moment arrives before the shame. The report path is one tap away.</p>
-                <div class="scene-ui scene-coach">
-                  <span class="scene-badge">Nice catch</span>
-                  <h4>That sender was pretending to be payroll.</h4>
-                  <p>The domain ended in <code>-benefits.co</code>, not your company domain. Reporting took 4.2 seconds — faster than 82% of your team.</p>
-                  <div class="scene-meter"><span></span></div>
-                  <div class="scene-foot"><span>Lesson 1 of 3</span><strong>Continue</strong></div>
+                <div class="scene-frag frag-br">
+                  <span class="frag-label">Exclusion</span>
+                  <strong>Executive team</strong>
+                  <em>Excluded by policy</em>
                 </div>
-              </article>
+              </div>
 
-              <article class="scene-card" data-scene="3">
-                <span class="scene-tag">04 · Prove</span>
-                <h3>Show the trend.<br>Keep the trail.</h3>
-                <p>Board-ready evidence, scoped to the campaign and tied to the policy that authorized it.</p>
-                <div class="scene-ui scene-report">
-                  <div class="scene-ui-head"><span>Quarterly readiness</span><span class="scene-pill">Q1</span></div>
-                  <div class="scene-score">86<span>/100</span><em>+12 vs Q4</em></div>
-                  <div class="scene-bars" aria-hidden="true"><i style="--h:32%"></i><i style="--h:41%"></i><i style="--h:39%"></i><i style="--h:55%"></i><i style="--h:63%"></i><i style="--h:59%"></i><i style="--h:74%"></i><i style="--h:86%"></i></div>
-                  <div class="scene-foot"><span>Export CSV · PDF</span><strong>Audit trail attached</strong></div>
+              <div class="scene-frag-group" data-frags="1">
+                <div class="scene-frag frag-tl">
+                  <span class="frag-label">Inbox</span>
+                  <strong>Payroll update</strong>
+                  <em>payroll@contoso-benefits.co</em>
+                  <div class="frag-line"><span>Received</span><b>09:41</b></div>
                 </div>
-              </article>
+                <div class="scene-frag frag-tr">
+                  <span class="frag-label">Decision point</span>
+                  <strong>Before the secret</strong>
+                  <em>The scenario stops here.</em>
+                </div>
+                <div class="scene-frag frag-br">
+                  <span class="frag-label">Safe payload</span>
+                  <strong>Credential-free</strong>
+                  <em>No proxy · no session capture</em>
+                </div>
+              </div>
+
+              <div class="scene-frag-group" data-frags="2">
+                <div class="scene-frag frag-tl">
+                  <span class="frag-label">Coaching</span>
+                  <strong>A domain mismatch.</strong>
+                  <em>The sender used -benefits.co, not your company domain.</em>
+                </div>
+                <div class="scene-frag frag-tr">
+                  <span class="frag-label">Report path</span>
+                  <span class="frag-big">4.2s</span>
+                  <em>One tap · no penalty</em>
+                </div>
+                <div class="scene-frag frag-br">
+                  <span class="frag-label">No leaderboard</span>
+                  <strong>Private by default</strong>
+                  <em>Coaching before shame</em>
+                </div>
+              </div>
+
+              <div class="scene-frag-group" data-frags="3">
+                <div class="scene-frag frag-tl">
+                  <span class="frag-label">Readiness</span>
+                  <span class="frag-big">86<span>/100</span></span>
+                  <div class="frag-bar" aria-hidden="true"><i style="--h:32%"></i><i style="--h:41%"></i><i style="--h:39%"></i><i style="--h:55%"></i><i style="--h:63%"></i><i style="--h:59%"></i><i style="--h:74%"></i><i style="--h:86%"></i></div>
+                  <em>+12 vs Q4</em>
+                </div>
+                <div class="scene-frag frag-tr">
+                  <span class="frag-label">Evidence</span>
+                  <strong>Approval trail</strong>
+                  <em>Attached to the campaign</em>
+                </div>
+                <div class="scene-frag frag-br">
+                  <span class="frag-label">Export</span>
+                  <strong>CSV · PDF</strong>
+                  <em>Scoped to the policy</em>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -293,19 +272,19 @@
         <div class="spatial-copy">
           <p class="eyebrow reveal">Craft notes</p>
           <h2 class="reveal">Depth with<br><span class="muted-ink">a reason.</span></h2>
-          <p class="section-lede reveal">Every 3D move maps to a real relationship: one layer behind another, a card that follows your hand, a transition that shows where the content went. Nothing here spins for decoration.</p>
+          <p class="section-lede reveal">Every 3D move maps to a real relationship: a core that turns with your hand, a film that changes scenes on scroll, a transition that shows where the content went. Nothing here spins for decoration.</p>
           <div class="tech-list">
             <div class="tech reveal" style="--d:0ms">
               <span class="tech-num">01</span>
-              <div><strong>Perspective, not spectacle</strong><p>CSS <code>perspective</code> and layered <code>translateZ</code> give the cards hierarchy without a WebGL dependency.</p></div>
+              <div><strong>Perspective, not spectacle</strong><p>A lightweight <code>canvas</code> projects a particle sphere in 3D. No WebGL dependency, no asset download, no lost frames.</p></div>
             </div>
             <div class="tech reveal" style="--d:50ms">
               <span class="tech-num">02</span>
-              <div><strong>The pointer as a spring</strong><p>A small <code>requestAnimationFrame</code> loop lerps toward the pointer, then carries release velocity into the glide.</p></div>
+              <div><strong>The pointer as a spring</strong><p>A small <code>requestAnimationFrame</code> loop lerps toward the pointer, so the core and fragments settle instead of snapping.</p></div>
             </div>
             <div class="tech reveal" style="--d:100ms">
               <span class="tech-num">03</span>
-              <div><strong>Scroll as a timeline</strong><p><code>IntersectionObserver</code> reveals content at the moment it enters view. No scroll-jacking, no layout shift.</p></div>
+              <div><strong>Scroll as a timeline</strong><p>The hero is a native scroll film. Scene changes follow scroll position — no hijacked wheel, no layout shift.</p></div>
             </div>
             <div class="tech reveal" style="--d:150ms">
               <span class="tech-num">04</span>
@@ -314,34 +293,24 @@
           </div>
         </div>
 
-        <div class="stack-scene reveal" id="stackScene">
-          <div class="stack-glow" aria-hidden="true"></div>
-          <div class="stack" id="stack" role="img" aria-label="Three layered cards showing a simulation, a coaching moment, and an evidence report">
-            <article class="stack-card card-evidence">
-              <span class="stack-tag">03 · Prove</span>
-              <strong>Audit-ready evidence</strong>
-              <p>Approvals, delivery, coaching completion, and retention — attached to the campaign that produced them.</p>
-              <div class="stack-chart" aria-hidden="true"><i style="--h:34%"></i><i style="--h:48%"></i><i style="--h:42%"></i><i style="--h:61%"></i><i style="--h:74%"></i><i style="--h:88%"></i></div>
-            </article>
-            <article class="stack-card card-coach">
-              <span class="stack-tag">02 · Coach</span>
-              <strong>Teach at the moment of doubt</strong>
-              <p>“That sender was pretending to be payroll. Reporting it took 4.2 seconds.”</p>
-              <div class="stack-meter"><span></span></div>
-            </article>
-            <article class="stack-card card-sim">
-              <span class="stack-tag">01 · Simulate</span>
-              <strong>Credential-free by design</strong>
-              <p>Scenarios stop at the decision point. No password field. No proxy. No session capture.</p>
-              <div class="stack-signals" aria-hidden="true"><span>Mismatched domain</span><span>Urgency</span><span>Unexpected request</span></div>
-              <ul class="stack-checks" aria-hidden="true"><li>No password field</li><li>No proxy or session replay</li><li>Stops at the coaching moment</li></ul>
-              <div class="stack-chips"><span>Safe payload</span><span>Localized</span><span>Adaptive</span></div>
-            </article>
+        <div class="craft-aside reveal" id="craftAside">
+          <div class="craft-quote">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>Motion should explain a relationship, not decorate a transition.</p>
+            <div class="craft-sign"><span>Aegis design notes</span><span>2026</span></div>
           </div>
-          <p class="drag-hint"><span aria-hidden="true">↔</span> Drag to rotate</p>
+          <div class="craft-orb" aria-hidden="true"></div>
+          <p class="craft-caption"><span aria-hidden="true">✦</span> Built with perspective, restraint, and a native scroll timeline.</p>
         </div>
       </div>
     </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group"><span>Perspective</span><i></i><span>Restraint</span><i></i><span>Spring</span><i></i><span>Scroll as timeline</span><i></i><span>Consent-first</span><i></i><span>Accessibility</span><i></i></div>
+        <div class="marquee-group"><span>Perspective</span><i></i><span>Restraint</span><i></i><span>Spring</span><i></i><span>Scroll as timeline</span><i></i><span>Consent-first</span><i></i><span>Accessibility</span><i></i></div>
+      </div>
+    </div>
 
     <section class="section metrics">
       <div class="container">
@@ -499,6 +468,7 @@
     </div>
   </footer>
 
+  <script src="core-visual.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>
